@@ -1,0 +1,10 @@
+python-dotenv==1.2.2
+python-telegram-bot==22.8
+supabase==2.8.1
+openai==2.44.0
+requests==2.34.2
+
+# python-telegram-bot>=22 needs httpx>=0.27; supabase 2.8.1 caps httpx<0.28.
+# Pin lands in that window and pulls httpcore 1.x, which is required for
+# httpx to import at all on Python 3.14 (older httpcore 0.x crashes on import).
+httpx==0.27.2
